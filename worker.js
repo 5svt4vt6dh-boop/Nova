@@ -30,9 +30,9 @@ export default {
       }
 
       const contents = body.messages
-        .filter(m => m && (m.role === "user" || m.role === "model") && typeof m.text === "string")
+        .filter(m => m && (m.role === "user" || m.role === "nova" || m.role === "model") && typeof m.text === "string")
         .slice(-20)
-        .map(m => ({ role: m.role, parts: [{ text: m.text.slice(0, 6000) }] }));
+        .map(m => ({ role: m.role === "user" ? "user" : "model", parts: [{ text: m.text.slice(0, 6000) }] }));
 
       if (!contents.length || contents[contents.length - 1].role !== "user") {
         return Response.json({ error: "A user message is required" }, { status: 400, headers: cors });
