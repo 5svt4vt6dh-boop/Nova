@@ -1,0 +1,11 @@
+{
+  "name": "Nova — Kişisel Asistan",
+  "short_name": "Nova",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1017",
+  "theme_color": "#10131b",
+  "description": "Nova kişisel asistanının başlangıç arayüzü"
+}
