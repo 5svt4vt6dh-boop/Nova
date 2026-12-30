@@ -72,7 +72,10 @@ export default {
 
       return Response.json({ reply: answer }, { headers: { ...cors, "Cache-Control": "no-store" } });
     } catch (error) {
-      return Response.json({ error: "Invalid request or server error" }, { status: 400, headers: cors });
+      return Response.json({
+        error: "Worker processing failed",
+        details: error instanceof Error ? error.message : "Unknown server error"
+      }, { status: 500, headers: { ...cors, "Cache-Control": "no-store" } });
     }
   }
 };
