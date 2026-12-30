@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10131b">
+  <meta name="description" content="Nova — kişisel Türkçe yapay zekâ asistanı arayüzü">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Nova</title>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><div class="orb">✦</div><div><h1>Nova</h1><p>Kişisel asistanın</p></div></div>
+      <button id="clearBtn" class="icon-btn" aria-label="Sohbeti temizle" title="Sohbeti temizle">⋯</button>
+    </header>
+    <section id="messages" class="messages" aria-live="polite">
+      <div class="welcome">
+        <div class="welcome-orb">✦</div>
+        <h2>Merhaba, ben Nova.</h2>
+        <p>Buradayım. Aklından geçenleri birlikte düşünelim.</p>
+        <div class="suggestions">
+          <button class="suggestion">Bugün için plan yapalım</button>
+          <button class="suggestion">Bir fikri birlikte geliştirelim</button>
+          <button class="suggestion">Aklımdakini anlatmak istiyorum</button>
+        </div>
+      </div>
+    </section>
+    <form id="chatForm" class="composer">
+      <textarea id="messageInput" rows="1" placeholder="Nova'ya bir şey yaz..." aria-label="Mesajın"></textarea>
+      <button id="sendBtn" type="submit" aria-label="Gönder">↑</button>
+    </form>
+    <footer>Nova başlangıç sürümü · Sohbetler bu cihazda saklanır</footer>
+  </main>
+  <script src="./app.js" defer></script>
+</body>
+</html>
